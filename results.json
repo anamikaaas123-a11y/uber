@@ -1,0 +1,170 @@
+{
+  "rows": 150000,
+  "columns": 21,
+  "status_counts": {
+    "Completed": 93000,
+    "Cancelled by Driver": 27000,
+    "No Driver Found": 10500,
+    "Cancelled by Customer": 10500,
+    "Incomplete": 9000
+  },
+  "not_completed_pct": 38.0,
+  "baseline_accuracy_always_completed": 0.62,
+  "test_rows": 30000,
+  "features_used": [
+    "Hour",
+    "DayOfWeek",
+    "Month",
+    "IsWeekend",
+    "Vehicle Type",
+    "Pickup Location",
+    "Drop Location"
+  ],
+  "payment_share_completed_pct": {
+    "UPI": 44.98,
+    "Cash": 24.85,
+    "Uber Wallet": 12.05,
+    "Credit Card": 10.02,
+    "Debit Card": 8.09
+  },
+  "completed_booking_value_median": 414.0,
+  "completed_ride_distance_median": 26.02,
+  "rate_by_vehicle_pct": {
+    "Auto": 38.12,
+    "Bike": 37.67,
+    "Go Mini": 37.77,
+    "Go Sedan": 38.56,
+    "Premier Sedan": 37.87,
+    "Uber XL": 37.45,
+    "eBike": 37.95
+  },
+  "rate_by_hour_pct": {
+    "0": 37.51,
+    "1": 39.12,
+    "2": 36.3,
+    "3": 37.82,
+    "4": 37.17,
+    "5": 38.44,
+    "6": 37.28,
+    "7": 38.61,
+    "8": 37.81,
+    "9": 38.26,
+    "10": 37.53,
+    "11": 37.38,
+    "12": 38.08,
+    "13": 38.28,
+    "14": 38.7,
+    "15": 38.34,
+    "16": 38.03,
+    "17": 37.88,
+    "18": 38.56,
+    "19": 38.46,
+    "20": 37.64,
+    "21": 36.95,
+    "22": 38.41,
+    "23": 37.65
+  },
+  "rate_by_month_pct": {
+    "1": 38.18,
+    "2": 38.22,
+    "3": 37.46,
+    "4": 37.44,
+    "5": 38.14,
+    "6": 37.64,
+    "7": 38.54,
+    "8": 38.43,
+    "9": 38.42,
+    "10": 37.51,
+    "11": 38.2,
+    "12": 37.79
+  },
+  "rate_by_weekday_pct": {
+    "0": 38.47,
+    "1": 38.43,
+    "2": 37.91,
+    "3": 37.75,
+    "4": 38.06,
+    "5": 37.6,
+    "6": 37.78
+  },
+  "pickup_highest_rate_pct": {
+    "Vinobapuri": 45.32,
+    "Akshardham": 43.86,
+    "Chhatarpur": 41.86,
+    "Badshahpur": 41.71,
+    "Pragati Maidan": 41.52,
+    "Netaji Subhash Place": 41.33,
+    "Vatika Chowk": 41.3,
+    "Faridabad Sector 15": 41.28,
+    "Indirapuram": 41.1,
+    "IFFCO Chowk": 40.84
+  },
+  "pickup_lowest_rate_pct": {
+    "Gurgaon Sector 29": 35.68,
+    "Laxmi Nagar": 35.63,
+    "Anand Vihar": 35.62,
+    "Subhash Nagar": 35.54,
+    "Sushant Lok": 35.41,
+    "RK Puram": 35.29,
+    "IMT Manesar": 35.24,
+    "Yamuna Bank": 35.19,
+    "Subhash Chowk": 34.39,
+    "Welcome": 33.73
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.62,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.4984,
+      "pr_auc": 0.3837,
+      "confusion_matrix": [
+        [
+          18600,
+          0
+        ],
+        [
+          11400,
+          0
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.62,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5016,
+      "pr_auc": 0.3864,
+      "confusion_matrix": [
+        [
+          18600,
+          0
+        ],
+        [
+          11400,
+          0
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.6189,
+      "precision": 0.4086,
+      "recall": 0.0067,
+      "f1": 0.0131,
+      "roc_auc": 0.5045,
+      "pr_auc": 0.3857,
+      "confusion_matrix": [
+        [
+          18490,
+          110
+        ],
+        [
+          11324,
+          76
+        ]
+      ]
+    }
+  }
+}
